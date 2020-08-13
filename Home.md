@@ -1,0 +1,1 @@
+Wireless Targets uses a series of satellite targets with microcontroller boards that communicate to a raspberry pi host that monitors and maintains them.    
